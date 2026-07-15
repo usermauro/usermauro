@@ -3,7 +3,6 @@ class Me {
     construct() {
         this.username = "usermauro";
         this.pronouns = "he/him";
-        this.country = "Argentina";
         this.contact = "mauroncioci@gmail.com";
 
         this.skills = [];
