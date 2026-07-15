@@ -21,52 +21,33 @@ class Me {
 
 const me = new Me();
 
-// languages
-me.learn("JavaScript");
-me.learn("C#");
+// engineering
+me.learn("Keeping production systems healthy");
+me.learn("Leading technical migrations");
+me.learn("Developer experience");
+me.learn("Reducing technical debt");
 
-// mobile
-me.learn("App Store deployment");
-me.learn("Google Play deployment");
-me.learn("React Native");
-me.learn("Gradle");
-me.learn("Xcode");
-me.learn("Firebase analytics");
-me.learn("Push notifications");
+// core expertise
+me.learn("Mobile engineering (React Native)");
+me.learn("Android & iOS ecosystem");
+me.learn("Release engineering");
 
 // infrastructure
-me.learn("Linux");
-me.learn("Sysadmin");
-me.learn("Amazon Web Services");
-me.learn("Docker");
+me.learn("AWS, Linux, Docker & CI/CD");
 
-// frontend
-me.learn("React");
-me.learn("Astro");
-me.learn("Sass");
-me.learn("Tailwind");
-me.learn("Redux");
-me.learn("MobX");
+// additional experience
+me.learn("Web development (React, Astro)");
+me.learn("Backend development (Node.js)");
 
-// backend
-me.learn("Nodejs");
-me.learn("Express");
-me.learn("JWT");
-
-// databases
-me.learn("PostgreSQL");
-me.learn("MongoDB");
-me.learn("Sequelize");
-me.learn("Mongoose");
-
-// game development
-me.learn("Unity");
-me.learn("Netcode");
+// game development (hobby)
+me.learn("Unity + Netcode");
+me.learn("Real-time networking");
 
 // hidden achievements
-me.unlock("Fixed production on Friday");
-me.unlock("Survived React Native upgrades");
-me.unlock("Debugged without AI");
 me.unlock("Have you tried turning it off and on again?");
+me.unlock("Fixed production on Friday");
+me.unlock("Survived multiple RN upgrades (Fabric architecture included)");
+me.unlock("Debugged without AI");
 me.unlock("It was the cache");
+me.unlock("Keeping production boring");
 ```
