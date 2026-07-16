@@ -27,19 +27,14 @@ me.learn("Developer experience");
 me.learn("Reducing technical debt");
 
 // core expertise
-me.learn("Mobile engineering (React Native)");
+me.learn("Mobile engineering");
 me.learn("Android & iOS ecosystem");
-me.learn("Release engineering");
-
-// infrastructure
-me.learn("AWS, Linux, Docker & CI/CD");
 
 // additional experience
-me.learn("Web development (React, Astro)");
-me.learn("Backend development (Node.js)");
-
-// game development (hobby)
-me.learn("Unity + Netcode");
+me.learn("AWS, Linux, Docker & CI/CD");
+me.learn("Web development");
+me.learn("Backend development");
+me.learn("Game development with Unity + Netcode");
 me.learn("Real-time networking");
 
 // hidden achievements
