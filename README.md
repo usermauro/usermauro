@@ -26,15 +26,19 @@ me.learn("Leading technical migrations");
 me.learn("Developer experience");
 me.learn("Reducing technical debt");
 
-// core expertise
-me.learn("Mobile engineering");
-me.learn("Android & iOS ecosystem");
+// agents
+me.learn("Running agents in Cursor & Claude");
+me.learn("Building and configuring Grok bots");
+me.learn("MCP across metrics, mail & Drive");
 
-// additional experience
+// core expertise
+me.learn("Android & iOS ecosystem");
 me.learn("AWS, Linux, Docker & CI/CD");
 me.learn("Web development");
 me.learn("Backend development");
-me.learn("Game development with Unity + Netcode");
+
+// additional experience
+me.learn("Game development with Unity");
 me.learn("Real-time networking");
 
 // hidden achievements
